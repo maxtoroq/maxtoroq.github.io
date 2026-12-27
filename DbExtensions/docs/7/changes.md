@@ -2,6 +2,11 @@
 title: Changelog (v7)
 ---
 
+### v7.1.0
+- Fixed #91: SqlSet.Select() overrides original columnList instead of creating subquery
+- Fixed IncludeMany() bug
+- Changes for QE
+
 ### v7.0.0
 - Removed .NET Framework and .NET Standard targets
 - String interpolation in all APIs that previously used composite formatting (SqlBuilder, SqlSet and others)
